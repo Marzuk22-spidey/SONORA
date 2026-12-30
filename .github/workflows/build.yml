@@ -53,4 +53,4 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: app-universal-gms-release
-          path: app/build/outputs/apk/universalGms/release/*.apk
+          path: app/build/outputs/apk/universalGms/debug/*.apk
