@@ -2399,7 +2399,7 @@ class MusicService :
                         }
                     }
                 }
-            } else if (player.mediaItemCount - player.currentMediaItemIndex <= 2 && !currentQueue.hasNextPage()) {
+            } else if (reason != Player.MEDIA_ITEM_TRANSITION_REASON_PLAYLIST_CHANGED && !player.hasNextMediaItem() && !currentQueue.hasNextPage()) {
                 // When queue is about to end and has no more pages, seamlessly continue with similar genre songs
                 startRadioSeamlessly()
             }
