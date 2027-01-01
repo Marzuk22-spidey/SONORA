@@ -108,7 +108,7 @@ fun WrappedIntro(onNext: () -> Unit) {
                         slideInVertically(animationSpec = tween(SLIDE_IN_DURATION, delayMillis = ICON_DELAY))
             ) {
                 Image(
-                    painter = painterResource(id = R.drawable.beatwave_logo),
+                    painter = painterResource(id = R.drawable.sonora_logo),
                     contentDescription = stringResource(id = R.string.wrapped_logo_content_description),
                     modifier = Modifier
                         .size(100.dp)

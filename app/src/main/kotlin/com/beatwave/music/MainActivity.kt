@@ -2936,8 +2936,8 @@ class MainActivity : ComponentActivity() {
                     contentAlignment = Alignment.Center
                 ) {
                     Image(
-                        painter = painterResource(com.beatwave.music.R.drawable.beatwave_logo),
-                        contentDescription = "BeatWave Logo",
+                        painter = painterResource(com.beatwave.music.R.drawable.sonora_logo),
+                        contentDescription = "SONORA Logo",
                         modifier = Modifier.fillMaxSize(),
                         contentScale = androidx.compose.ui.layout.ContentScale.Crop
                     )

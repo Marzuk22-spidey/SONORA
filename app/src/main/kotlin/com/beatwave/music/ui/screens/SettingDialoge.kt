@@ -110,7 +110,7 @@ fun SettingDialoge(
                         .padding(start = 4.dp, top = 10.dp, end = 4.dp, bottom = 10.dp)
                 ) {
                     Image(
-                        painter = painterResource(id = R.drawable.beatwave_logo),
+                        painter = painterResource(id = R.drawable.sonora_logo),
                         contentDescription = "App Icon",
                         modifier = Modifier
                             .size(24.dp)

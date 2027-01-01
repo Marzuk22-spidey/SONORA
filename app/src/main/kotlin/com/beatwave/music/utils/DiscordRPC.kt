@@ -59,7 +59,7 @@ class DiscordRPC(
         }
         if (button2Visible) {
             val resolvedText = resolveVariables(
-                button2Text.ifEmpty { "Visit BeatWave" },
+                button2Text.ifEmpty { "Visit SONORA" },
                 song
             )
             buttonsList.add(resolvedText to "https://github.com/beatlabs790/BeatWave")

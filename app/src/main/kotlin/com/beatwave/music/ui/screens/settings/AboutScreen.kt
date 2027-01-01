@@ -149,7 +149,7 @@ fun AboutScreen(
                         modifier = Modifier.padding(14.dp)
                     ) {
                         Image(
-                            painter = painterResource(R.drawable.beatwave_logo),
+                            painter = painterResource(R.drawable.sonora_logo),
                             contentDescription = stringResource(R.string.wrapped_logo_content_description),
                             modifier = Modifier.size(64.dp),
                             contentScale = ContentScale.Fit
@@ -159,7 +159,7 @@ fun AboutScreen(
             }
 
             Text(
-                text = "BeatWave",
+                text = "SONORA",
                 style = MaterialTheme.typography.displaySmall.copy(
                     fontFamily = rememberBrandFontFamily(),
                     fontWeight = FontWeight.Bold,
@@ -183,7 +183,7 @@ fun AboutScreen(
                 horizontalArrangement = Arrangement.spacedBy(8.dp)
             ) {
                 Image(
-                    painter = painterResource(R.drawable.beatwave_logo),
+                    painter = painterResource(R.drawable.sonora_logo),
                     contentDescription = null,
                     modifier = Modifier.size(20.dp),
                     colorFilter = ColorFilter.tint(MaterialTheme.colorScheme.primary)

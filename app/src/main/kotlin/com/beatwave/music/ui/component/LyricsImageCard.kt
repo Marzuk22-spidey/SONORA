@@ -408,7 +408,7 @@ fun LyricsImageCard(
                         contentAlignment = Alignment.Center
                     ) {
                         Image(
-                            painter = painterResource(id = R.drawable.beatwave_logo),
+                            painter = painterResource(id = R.drawable.sonora_logo),
                             contentDescription = null,
                             modifier = Modifier
                                 .size(16.dp)

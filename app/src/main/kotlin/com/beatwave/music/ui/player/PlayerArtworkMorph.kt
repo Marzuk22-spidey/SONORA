@@ -485,7 +485,7 @@ fun MorphingCoverArt(
                 contentAlignment = Alignment.Center
             ) {
                 Icon(
-                    painter = painterResource(R.drawable.beatwave_logo),
+                    painter = painterResource(R.drawable.sonora_logo),
                     contentDescription = contentDescription,
                     tint = MaterialTheme.colorScheme.onSurfaceVariant.copy(alpha = 0.5f),
                     modifier = Modifier.size(64.dp)

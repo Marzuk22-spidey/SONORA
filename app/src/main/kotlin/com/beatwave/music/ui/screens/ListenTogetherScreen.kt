@@ -680,7 +680,7 @@ private fun RoomStatusCard(
         val link = "https://beatwave.de5.net/sync/$roomCode"
         val sendIntent = Intent().apply {
             action = Intent.ACTION_SEND
-            putExtra(Intent.EXTRA_TEXT, "Join my BeatWave Sync session! Listen together in realtime: $link")
+            putExtra(Intent.EXTRA_TEXT, "Join my SONORA Sync session! Listen together in realtime: $link")
             type = "text/plain"
         }
         val shareIntent = Intent.createChooser(sendIntent, null)
@@ -694,7 +694,7 @@ private fun RoomStatusCard(
         }
         coroutineScope.launch(Dispatchers.IO) {
             val playlistId = "sync_${System.currentTimeMillis()}"
-            val playlistName = "BeatWave Sync ($roomCode)"
+            val playlistName = "SONORA Sync ($roomCode)"
             database.insert(PlaylistEntity(id = playlistId, name = playlistName))
             val songEntities = queue.map { track ->
                 SongEntity(

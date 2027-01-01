@@ -366,8 +366,8 @@ fun WelcomePagerScreen(onFinished: () -> Unit) {
                         ) {
                             Box(contentAlignment = Alignment.Center, modifier = Modifier.padding(10.dp)) {
                                 androidx.compose.foundation.Image(
-                                    painter = painterResource(com.beatwave.music.R.drawable.beatwave_logo),
-                                    contentDescription = "BeatWave Logo",
+                                    painter = painterResource(com.beatwave.music.R.drawable.sonora_logo),
+                                    contentDescription = "SONORA Logo",
                                     modifier = Modifier.fillMaxSize(),
                                     contentScale = androidx.compose.ui.layout.ContentScale.Fit
                                 )
@@ -711,7 +711,7 @@ fun WelcomePagerScreen(onFinished: () -> Unit) {
                                 title = "Import Spotify Liked Songs",
                                 description = when {
                                     isImportingSpotifyLiked -> "Importing Spotify Liked Songs... ($importedSpotifyLikedCount)"
-                                    spotifyLikedImportDone -> "Imported $importedSpotifyLikedCount liked songs into BeatWave library!"
+                                    spotifyLikedImportDone -> "Imported $importedSpotifyLikedCount liked songs into SONORA library!"
                                     else -> "Sync your Spotify Liked Songs directly into your local library."
                                 },
                                 shape = bottomCardShape,
@@ -804,7 +804,7 @@ fun WelcomePagerScreen(onFinished: () -> Unit) {
                     Spacer(modifier = Modifier.height(16.dp))
 
                     Text(
-                        text = "BeatWave is open-source and depends on community support to grow. Your help makes a difference!",
+                        text = "SONORA is open-source and depends on community support to grow. Your help makes a difference!",
                         style = MaterialTheme.typography.bodyLarge.copy(
                             fontFamily = GoogleSansFlex
                         ),
@@ -1339,8 +1339,8 @@ fun BeatWaveSonicWaveformVisualizer(modifier: Modifier = Modifier) {
                     .padding(14.dp)
             ) {
                 androidx.compose.foundation.Image(
-                    painter = painterResource(com.beatwave.music.R.drawable.beatwave_logo),
-                    contentDescription = "BeatWave Logo",
+                    painter = painterResource(com.beatwave.music.R.drawable.sonora_logo),
+                    contentDescription = "SONORA Logo",
                     modifier = Modifier.fillMaxSize(),
                     contentScale = androidx.compose.ui.layout.ContentScale.Fit
                 )
