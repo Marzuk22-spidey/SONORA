@@ -950,7 +950,11 @@ fun PlayerV2(
 
                                         Column(
                                             modifier = Modifier
-                                                .fillMaxSize()
+                                                .fillMaxWidth()
+                                                .fillMaxHeight(if (isQueueFullscreen) 1f else 0.65f)
+                                                .align(Alignment.BottomCenter)
+                                                .clip(RoundedCornerShape(topStart = 28.dp, topEnd = 28.dp))
+                                                .background(Color.Black.copy(alpha = 0.30f))
                                                 .pointerInput(Unit) {
                                                     detectVerticalDragGestures { _, dragAmount ->
                                                         if (dragAmount > 25f) {
@@ -997,7 +1001,6 @@ fun PlayerV2(
                                                 IconButton(
                                                     onClick = {
                                                         isQueueFullscreen = !isQueueFullscreen
-                                                        controlsVisible = !isQueueFullscreen
                                                     },
                                                     modifier = Modifier.size(36.dp)
                                                 ) {
@@ -1038,7 +1041,7 @@ fun PlayerV2(
             
             // Persistent Controls Array (Always at the bottom)
             AnimatedVisibility(
-                    visible = controlsVisible,
+                    visible = controlsVisible && playerState != PlayerInternalState.QUEUE,
                     enter = fadeIn(animationSpec = tween(500, easing = LinearOutSlowInEasing)) +
                             slideInVertically(animationSpec = tween(500, easing = LinearOutSlowInEasing)) { it / 2 } +
                             androidx.compose.animation.expandVertically(animationSpec = tween(500, easing = LinearOutSlowInEasing)),
@@ -1241,7 +1244,7 @@ fun PlayerV2(
 
             // Bottom Utility Action Bar
             AnimatedVisibility(
-                visible = controlsVisible,
+                visible = controlsVisible && playerState != PlayerInternalState.QUEUE,
                 enter = fadeIn(animationSpec = tween(500, easing = LinearOutSlowInEasing)) +
                         slideInVertically(animationSpec = tween(500, easing = LinearOutSlowInEasing)) { it / 2 } +
                         androidx.compose.animation.expandVertically(animationSpec = tween(500, easing = LinearOutSlowInEasing)),
