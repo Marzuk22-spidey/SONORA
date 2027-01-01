@@ -20,7 +20,7 @@
     <string name="installing_system_update">Sistemaren\neguneratzea instalatzen…</string>
     <string name="making_update_ready">Eguneratzea prestatzen; baliteke denbora behar izatea</string>
     <string name="your_app_getting_better">Zure aplikazioa are hobea izaten ari da…</string>
-    <string name="update_includes_features">Eguneratze honek ezaugarri berriak eta BeatWave %1$s bertsioko berrikuntzak dakartza, zure aplikazioa are erabilgarriagoa izan dadin. Informazio gehiago: %2$s.</string>
+    <string name="update_includes_features">Eguneratze honek ezaugarri berriak eta SONORA %1$s bertsioko berrikuntzak dakartza, zure aplikazioa are erabilgarriagoa izan dadin. Informazio gehiago: %2$s.</string>
     <string name="whats_new">Zer berri?</string>
     <string name="update_available">Eguneratu</string>
     <string name="checking_for_updates">Eguneratzeak bilatzen…</string>
